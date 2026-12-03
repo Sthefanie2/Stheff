@@ -4,6 +4,7 @@
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <title>FIA'O</title>
+        <link rel="stylesheet" href="extras.css">
         <link rel="stylesheet" href="style.css">
     </head>
  
@@ -51,6 +52,20 @@
  
             <!-- Teléfono -->
             <div class="phone-container">
+
+                <!-- Figuras decorativas -->
+                <div class="figuras" aria-hidden="true">
+                    <span class="fig fig--sol"></span>
+                    <span class="fig fig--aro-rojo"></span>
+                    <span class="fig fig--aro-amarillo"></span>
+                    <span class="fig fig--punto"></span>
+                    <span class="fig fig--cuadro"></span>
+                    <span class="fig fig--puntos"></span>
+                    <svg class="fig fig--ola" viewBox="0 0 400 120" preserveAspectRatio="none">
+                        <path d="M0 70 C 90 20, 190 110, 400 30 L400 120 L0 120 Z" fill="#ffd21c" opacity="0.9"/>
+                        <path d="M0 100 C 110 60, 230 120, 400 70 L400 120 L0 120 Z" fill="#8f1015" opacity="0.9"/>
+                    </svg>
+                </div>
  
                 <div class="phone">
  
@@ -191,6 +206,28 @@
             </div>
  
         </main>
+
+
+        <!-- Pie de página -->
+        <footer class="pie">
+            <div class="pie__contenido">
+                <a class="pie__logo" href="index.html" aria-label="FIA’O, volver al inicio">
+                    <img src="logofiao.png" alt="FIA’O · Tu libreta de fiado, ahora digital." width="130" height="64">
+                </a>
+                <span class="pie__separador" aria-hidden="true"></span>
+                <p class="pie__lema">Tu información está segura con nosotros.</p>
+                <div class="pie__derecha">
+                    <p class="pie__fecha">Última actualización: 2 de diciembre de 2026</p>
+                    <nav class="pie__enlaces" aria-label="Enlaces legales">
+                        <a href="politica.html">Política de privacidad</a>
+                        <a href="terminos.html">Términos y condiciones</a>
+                    </nav>
+                </div>
+            </div>
+            <svg class="pie__ola" viewBox="0 0 1200 54" preserveAspectRatio="none" aria-hidden="true">
+                <path d="M0 54 L0 40 C 250 0, 500 50, 800 24 C 960 10, 1100 12, 1200 0 L1200 54 Z" fill="#ffd21c"/>
+            </svg>
+        </footer>
  
     </body>
 </html>
